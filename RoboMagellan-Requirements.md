@@ -68,7 +68,7 @@ The materials could be anything including, but not limited to:
   - the extension is aimed at giving sensors a better vantage point
 
 ### Hardware limitations
-- Thus far there don't seem to be any real limitations here that I am concerned about. See [RC Car Design](Rc-Car-Design.md) for more details.
+- Thus far there don't seem to be any real limitations here that I am concerned about. See [RC Car Design](Rc-Car-Design) for more details.
 
 
 ## Play Rules

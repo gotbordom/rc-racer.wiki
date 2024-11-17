@@ -5,6 +5,6 @@ This wiki is aimed at keeping everything documented from the product needs throu
 The current goal is to enter into the RoboGames under the RoboMagellan competition.
 
 # Table of Contents
-- [RoboMagellan Requirements](RoboMagellan-Requirements.md)
-- [RC Car Design](Rc-Car-Design.md)
-- [Software Design](Software-Design.md)
+- [RoboMagellan Requirements](RoboMagellan-Requirements)
+- [RC Car Design](Rc-Car-Design)
+- [Software Design](Software-Design)
