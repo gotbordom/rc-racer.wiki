@@ -118,6 +118,7 @@ While there is more detailed scoring on in regards to what it means to not touch
 
 
 ## Basic functionality needs
+This is more of a checklist that I can come back to as needed. Please see [Software Design](Software-Design) or [Rc Car Design](Rc-Car-Design) for more details each peice of this.
 - Diagnostics package
   - Battery life and estimated time left
   - CPU Tempurature
