@@ -116,3 +116,21 @@ While there is more detailed scoring on in regards to what it means to not touch
     - Based on the scoring the best min score could still be acheived by skipping required waypoints
       - NOTE: Bonue waypoints are not added if manditory waypoints are skipped.
 
+
+## Basic functionality needs
+- Diagnostics package
+  - Battery life and estimated time left
+  - CPU Tempurature
+  - CPU and Memory usage
+- Localization
+  - GPS / Acceleromitor
+  - Cameras
+  - (optional) Wheel encoders
+- Dynamic and static object tracking and avoidance
+  - Cameras
+    - Be able to see/track other cars
+    - Be able to see/track waypoints
+    - Be able to see/track known and unknown obstacles
+- Kill swith
+  - Starting with just a leash
+- RC reciever for manually driving needs
