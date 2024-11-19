@@ -1,0 +1,39 @@
+# Software Design
+
+This section is aimed at providing a template of what the software on the system will be. Since the main board for this work will be an Nvidia Jetson nano, any diagrams will likely aim to show the many microservices running on this small board.
+
+## Data requirements
+Since this is a real time system that will be merging many sensors with the aim of doing localization and obstacle tracking/avoidance, there will be a lot of data being produced and consumed. This section aims to mention all forms of that will be expected in order to create the best solution for handling this data in real time.
+
+### Data being produced
+- Camera
+  - Image streams
+  - Disparity maps
+  - Position estimates
+  - Detected static and/or dynamic obstacles
+  - Decteded mjor / minor objectives
+- GPS
+  - Position estimates
+- Accelerometer
+  - Position Estimates
+  - Velocity Estimates
+  - Acceleration Estimates
+- Wheel encoders ( longer term goal )
+  - Position Estimates
+    - NOTE: Wheel encoders are one of the few ways to better track slipage.
+- System Statistics
+  - Battery lifetime estimates
+  - Tempurature measurements
+- General logs
+
+### How will the data be used
+- Position Estimates
+  - Aggregated together to get a more accurate position of the car (localization)
+  - Choosing correct steering angle and speed to continue along the current path
+  - Visualizations for UI and debugging, etc.
+- Detected obstacles and/or objectives
+  - Update the konwn map
+  - Adjust current path as needed
+  - Visualizations for UI and debugging, etc.
+- System Stats
+  - Mainly as a way to track health of the system
