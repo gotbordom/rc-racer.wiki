@@ -5,7 +5,7 @@ This section is aimed at providing a template of what the software on the system
 ## Data requirements
 Since this is a real time system that will be merging many sensors with the aim of doing localization and obstacle tracking/avoidance, there will be a lot of data being produced and consumed. This section aims to mention all forms of that will be expected in order to create the best solution for handling this data in real time.
 
-### Data being produced
+### Data produced
 - Camera
   - Image streams
   - Disparity maps
@@ -26,7 +26,7 @@ Since this is a real time system that will be merging many sensors with the aim 
   - Tempurature measurements
 - General logs
 
-### How will the data be used
+### Data use cases
 - Position Estimates
   - Aggregated together to get a more accurate position of the car (localization)
   - Choosing correct steering angle and speed to continue along the current path
@@ -37,3 +37,10 @@ Since this is a real time system that will be merging many sensors with the aim 
   - Visualizations for UI and debugging, etc.
 - System Stats
   - Mainly as a way to track health of the system
+
+### Backend Software Requirements
+This secion aims to paint a better picture of what we will likely need from software to manage the data.
+
+This is a real time solution, with lots of data. I envision that in order to do all the tasks that an autonomous RC car will need to do, we will need a time effiecient way to:
+- Maintain / Update our current state
+- Access any previous states
