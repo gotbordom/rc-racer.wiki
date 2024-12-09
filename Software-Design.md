@@ -44,3 +44,10 @@ This secion aims to paint a better picture of what we will likely need from soft
 This is a real time solution, with lots of data. I envision that in order to do all the tasks that an autonomous RC car will need to do, we will need a time effiecient way to:
 - Maintain / Update our current state
 - Access any previous states
+
+
+## Third Party Utilities
+In this section we will talk about utilities that have been found to be very helpful when working whith this hardware.
+
+- PID Fan Controller for Jetson nano: https://github.com/Pyrestone/jetson-fan-ctl
+- Husarnet: https://husarnet.com/
