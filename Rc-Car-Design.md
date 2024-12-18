@@ -1,0 +1,62 @@
+TODO (AT) This is just some quick notes for when I come back to this
+Hardware list:
+- Frame:
+  - Name: Traxxis Slash
+  - Link: TBD
+  - Drawning: TBD
+- Steering Servo
+  - Name: Traxxis Slash default
+  - Link: TBD
+  - Drawning: TBD
+- Driving Motor
+  - Name: Traxxis Slash default
+  - Link: TBD
+  - Drawning: TBD
+- Computer:
+  - Name: NVIDIA Jetson Nano Developer Kit (945-13450-0000-100)
+  - Count: 1
+  - Link: TBD
+  - Drawning: TBD
+- Cpu fan:
+  - Name: Noctua NF-A4x20 5V PWM, Premium Quiet Fan, 4-Pin, 5V Version (40x20mm, Brown)
+  - Count: 1
+  - Link: TBD
+  - Drawning: TBD
+- Wifi / Bluetooth Adapter:
+  - Name: Waveshare AC8265 Wireless NIC Supports 2.4GHz / 5GHz Dual Band WiFi and Bluetoth 4.2
+  - Count: 1
+  - Link: TBD
+  - Drawning: TBD 
+- Computer Portable Battery
+  - Name: Waveshare AC8265 Wireless NIC Supports 2.4GHz / 5GHz Dual Band WiFi and Bluetoth 4.2
+  - Count: 2+ ( good to have backups )
+  - Link: TBD
+  - Drawning: TBD 
+- ESC
+  - Name: 
+  - Count: 1
+  - Link: TBD
+  - Drawning: TBD
+- Radio receiver and controller
+  - Name: Futaba 3PV 3-Channel 2.4GHz FHSS/S-FHSS Radio System w/R304SB Receive
+  - Count: 1
+  - Link: TBD
+  - Drawning: TBD 
+- Motor Battery
+  - Name: 
+  - Count: 2+ ( Good to have backups )
+  - Link: TBD
+  - Drawning: TBD 
+- Cameras in-use:
+  - Name: 8MP Camera Module with IMX219 Sensor 3280 × 2464 Resolution 200 Degree Wide Angle
+  - Count: 2
+  - Link: TBD
+  - Drawning: TBD
+- Cameras in-testing:
+  - NBame: Arducam Mini 8MP IMX219 Low Distortion 105°(D) FOV M12 Lens
+  - Count: 1
+  - Link: TBD
+  - Drawning: TBD
+- Specialty Boards ( TODO - I need to remember what these two boards are... I have everything written down somewhere. They allow me to switch between RC controller and computer being in control of motors )
+  - Name: TBD
+  - Count: 2
