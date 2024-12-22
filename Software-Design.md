@@ -49,5 +49,10 @@ This is a real time solution, with lots of data. I envision that in order to do 
 ## Third Party Utilities
 In this section we will talk about utilities that have been found to be very helpful when working whith this hardware.
 
+- Jtop monitor: https://jetsonhacks.com/2023/02/07/jtop-the-ultimate-tool-for-monitoring-nvidia-jetson-devices/
 - PID Fan Controller for Jetson nano: https://github.com/Pyrestone/jetson-fan-ctl
 - Husarnet: https://husarnet.com/
+
+## Important references
+- A good source for a ubuntu 20.04 image for this specific board: https://github.com/Qengineering/Jetson-Nano-Ubuntu-20-image
+- A good source for a ubuntu 20.04 ROS2 image for this specific board: https://github.com/CollaborativeRoboticsLab/JetsonNano-ROS2/blob/main/docs/u20-humble-Docker-Desktop.md

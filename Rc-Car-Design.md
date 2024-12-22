@@ -9,9 +9,24 @@ Hardware list:
   - Link: TBD
   - Drawning: TBD
 - Driving Motor
-  - Name: Traxxis Slash default
+  - Name: Traxxis Slash Titan 12T 550
   - Link: TBD
   - Drawning: TBD
+- Motor Driver
+  - Name: PCA9686 
+  - Link: https://www.adafruit.com/product/815
+  - Drawing: TBD
+  - Using: Nvidia Jetson Nano PINS 1,3,5,6
+      - Also known as 3.3 DC Volt, Ground and I2C Bus 1 (SDA/SCL)
+- IMU
+  - Name: BNO085 
+  - Link: https://www.adafruit.com/product/4754
+  - Drawing: TBD
+  - Using: Nvidia Jetson Nano PINS 17,20,27,28
+      - Also known as 3.3 DC Volt, Ground and I2C Bus 0 (SDA/SCL)
+  - NOTES:
+    - Known compatability issues: 
+      The BNO08x I2C implementation violates the I2C protocol in some circumstances. This causes it not to work well with certain chip families. It does not work well with Espressif ESP32, ESP32-S3, and NXP i.MX RT1011, and it does not work well with I2C multiplexers. Operation with SAMD51, RP2040, STM32F4, and nRF52840 is more reliable.
 - Computer:
   - Name: NVIDIA Jetson Nano Developer Kit (945-13450-0000-100)
   - Count: 1
