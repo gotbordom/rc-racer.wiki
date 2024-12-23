@@ -8,10 +8,22 @@ Hardware list:
   - Name: Traxxis Slash default
   - Link: TBD
   - Drawning: TBD
-- Driving Motor
+- Drive Motor:
   - Name: Traxxis Slash Titan 12T 550
   - Link: TBD
   - Drawning: TBD
+- Drive Gearing:
+  - Pinion Gear:
+    - Name: Unknown
+    - Teeth: 22
+  - Spur Gear:
+    - Name: Unknown
+    - Teeth: 76
+  - Transmission and differential Gear:
+    - Name: Traxxas Slash's Magnum 272
+    - Gear Ratio: 2.72
+    - NOTE: This is a combined unit, the differential COULD be removed and replaced. It hasn't been.
+  - Final Drive Ratio: (Spur Teeth / Pinion Teeth) * Internal Gear Ratio * Differential Gear Ratio = 3.45 * 2.72 = 9.384:1
 - Motor Driver
   - Name: PCA9686 
   - Link: https://www.adafruit.com/product/815
