@@ -35,7 +35,8 @@ Hardware list:
   - Insert: Foam
 - Motor Encoder:
   - Name: Digikey - H2-0128-0000-05-A-Y-U-F-B-X
-  - Style: magnetic
+  - Type: magnetic
+  - Style: Incremental
   - Pulses per Revolution: 128
   - NOTE: I am choosing this one for a few reasons:
     - I want the pulses to be low so I reduce inturrupt triggers handling ticks.
