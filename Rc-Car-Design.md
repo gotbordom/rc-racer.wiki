@@ -19,11 +19,24 @@ Hardware list:
   - Spur Gear:
     - Name: Unknown
     - Teeth: 76
-  - Transmission and differential Gear:
+  - Transmission Gear:
     - Name: Traxxas Slash's Magnum 272
     - Gear Ratio: 2.72
-    - NOTE: This is a combined unit, the differential COULD be removed and replaced. It hasn't been.
+  - Differential Gear:
+    - Name: Planetary gear differential with steel ring gear
+    - Combined into transmission ratio at this time. 
   - Final Drive Ratio: (Spur Teeth / Pinion Teeth) * Internal Gear Ratio * Differential Gear Ratio = 3.45 * 2.72 = 9.384:1
+- Wheel
+  - Name: Traxxas SCT dual profile
+  - Dimensions:
+    - Outer Diameter: 67.4mm (2.7in)
+    - Width: 28.5mm (1.1in)
+    - NOTE: Dimensions are expected to change, this param should be adjustable as needed. Tires get smaller after use :smirk:
+  - Insert: Foam
+- Motor Encoder:
+  - Name:
+  - Stlye: magnetic
+  - 
 - Motor Driver
   - Name: PCA9686 
   - Link: https://www.adafruit.com/product/815
