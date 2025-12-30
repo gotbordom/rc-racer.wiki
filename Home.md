@@ -9,3 +9,4 @@ The current goal is to enter into the RoboGames under the RoboMagellan competiti
 - [RoboMagellan Requirements](https://github.com/gotbordom/rc-racer/blob/main/documentation/RoboMagellan-Requirements.md)
 - [RC Car Design](https://github.com/gotbordom/rc-racer/blob/main/documentation/Rc-Car-Design.md)
 - [Software Design](https://github.com/gotbordom/rc-racer/blob/main/documentation/Software-Design.md)
+- [Software Development Plan](https://github.com/gotbordom/rc-racer/blob/main/documentation/Software-Development-Plan.md)
